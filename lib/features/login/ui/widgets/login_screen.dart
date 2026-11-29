@@ -84,6 +84,9 @@ class _LoginScreenState extends State<LoginScreen> {
                         onPressed: () {},
                       ),
 
+                      // todo: add sign in with [google, facebook and apple] button
+
+
                       verticalSpace(16),
                       const TermsAndConditionsText(),
                       verticalSpace(60),
